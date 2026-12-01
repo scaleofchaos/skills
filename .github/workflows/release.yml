@@ -1,0 +1,42 @@
+name: GitHub Release on version tag
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zip skill folder
+        run: |
+          test -d skills/scale-of-chaos-review
+          (cd skills && zip -r ../scale-of-chaos-review.zip scale-of-chaos-review)
+
+      - name: Extract release notes for this tag
+        id: notes
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          python3 - <<'PY'
+          import pathlib, re, os
+          tag = os.environ["GITHUB_REF_NAME"].removeprefix("v")
+          text = pathlib.Path("CHANGELOG.md").read_text()
+          pattern = rf"^## {re.escape(tag)}\s*$([\s\S]*?)(?=^## |\Z)"
+          m = re.search(pattern, text, re.M)
+          body = m.group(1).strip() if m else f"SCALE OF ChAOS {tag}"
+          pathlib.Path("release-body.md").write_text(body + "\n")
+          PY
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: release-body.md
+          files: |
+            scale-of-chaos-review.zip
+            scale-of-chaos.md
