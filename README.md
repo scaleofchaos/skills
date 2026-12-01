@@ -1,15 +1,14 @@
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://www.scaleofchaos.com/brand/wordmark-light.svg"
-    />
-    <img
-      src="https://www.scaleofchaos.com/brand/wordmark-dark.svg"
-      alt="SCALE OF ChAOS"
-      width="520"
-    />
-  </picture>
+  <img
+    src="https://www.scaleofchaos.com/brand/wordmark-dark.svg#gh-dark-mode-only"
+    alt="SCALE OF ChAOS"
+    width="520"
+  />
+  <img
+    src="https://www.scaleofchaos.com/brand/wordmark-light.svg#gh-light-mode-only"
+    alt="SCALE OF ChAOS"
+    width="520"
+  />
 </p>
 
 <p align="center">
