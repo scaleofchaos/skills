@@ -1,7 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/wordmark-light.svg" />
-    <img src="assets/wordmark-dark.svg" alt="SCALE OF ChAOS" width="520" />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://www.scaleofchaos.com/brand/wordmark-light.svg"
+    />
+    <img
+      src="https://www.scaleofchaos.com/brand/wordmark-dark.svg"
+      alt="SCALE OF ChAOS"
+      width="520"
+    />
   </picture>
 </p>
 
