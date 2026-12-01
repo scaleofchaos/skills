@@ -1,14 +1,18 @@
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/scaleofchaos/brand/main/wordmark-dark.svg#gh-dark-mode-only"
-    alt="SCALE OF ChAOS"
-    width="520"
-  />
-  <img
-    src="https://raw.githubusercontent.com/scaleofchaos/brand/main/wordmark-light.svg#gh-light-mode-only"
-    alt="SCALE OF ChAOS"
-    width="520"
-  />
+  <a href="https://scaleofchaos.com#gh-dark-mode-only">
+    <img
+      src="https://raw.githubusercontent.com/scaleofchaos/brand/main/wordmark-dark.svg"
+      alt="SCALE OF ChAOS"
+      width="520"
+    />
+  </a>
+  <a href="https://scaleofchaos.com#gh-light-mode-only">
+    <img
+      src="https://raw.githubusercontent.com/scaleofchaos/brand/main/wordmark-light.svg"
+      alt="SCALE OF ChAOS"
+      width="520"
+    />
+  </a>
 </p>
 
 <p align="center">
@@ -23,9 +27,7 @@
   <a href="https://scaleofchaos.com/releases/">Release notes</a>
 </p>
 
-## What SCALE OF ChAOS is
-
-A practical framework for reviewing cloud and distributed application architectures: eleven lenses (State through Security) for finding what a design puts at risk, early enough to decide what to do about it.
+SCALE OF ChAOS is a practical framework for reviewing cloud and distributed application architectures: eleven lenses (State through Security) for finding what a design puts at risk, early enough to decide what to do about it.
 
 The [site](https://scaleofchaos.com) is the source of truth for the framework, the review process, and how to run a review with an AI agent.
 
