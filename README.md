@@ -1,11 +1,11 @@
 <p align="center">
   <img
-    src="https://www.scaleofchaos.com/brand/wordmark-dark.svg#gh-dark-mode-only"
+    src="https://raw.githubusercontent.com/scaleofchaos/brand/main/wordmark-dark.svg#gh-dark-mode-only"
     alt="SCALE OF ChAOS"
     width="520"
   />
   <img
-    src="https://www.scaleofchaos.com/brand/wordmark-light.svg#gh-light-mode-only"
+    src="https://raw.githubusercontent.com/scaleofchaos/brand/main/wordmark-light.svg#gh-light-mode-only"
     alt="SCALE OF ChAOS"
     width="520"
   />
